@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.tmp
+data/splits/
+*.zip.part
+results/
+.ipynb_checkpoints/
+.DS_Store
